@@ -202,5 +202,29 @@
   "by": "@foodgasmic.tw",
   "notes": "Address from caption. Breakfast spot near Shuanglian Market",
   "video": "https://www.tiktok.com/@foodgasmic.tw/video/7606266423635201298"
+ },
+ {
+  "name": "睿咖啡 Barista Ray Coffee",
+  "address": "台北市大安區忠孝東路四段248巷11號",
+  "district": "Da'an 大安",
+  "note": "Iced guava coffee; lychee single-origin; mulberry jam coffee",
+  "lat": 25.0405284,
+  "lng": 121.5541467,
+  "approx": false,
+  "by": "@sonyabiteslife",
+  "notes": "Address from caption. Zhongxiao Dunhua MRT exit 4. Open 10:00-18:00 daily",
+  "video": "https://www.instagram.com/reel/DgWYDQDOtWw/"
+ },
+ {
+  "name": "毓鮨割烹 貴陽店 Yu Zhi Kappo",
+  "address": "台北市萬華區貴陽街二段39號",
+  "district": "Wanhua 萬華",
+  "note": "17-course omakase, NT$1380, no service charge",
+  "lat": 25.0396964,
+  "lng": 121.5050073,
+  "approx": false,
+  "by": "@1000cc_ig",
+  "notes": "Address from caption. 12:00-14:00, 17:30-21:00. Closed Mon. Tel 02-2388-8696",
+  "video": "https://www.instagram.com/reel/DguOixutnpy/"
  }
 ]
