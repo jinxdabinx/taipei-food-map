@@ -226,5 +226,77 @@
   "by": "@1000cc_ig",
   "notes": "Address from caption. 12:00-14:00, 17:30-21:00. Closed Mon. Tel 02-2388-8696",
   "video": "https://www.instagram.com/reel/DguOixutnpy/"
+ },
+ {
+  "name": "祇園.禪院壽喜燒專門店 Gion Zen-in Sukiyaki",
+  "address": "臺北市大安區樂利路11巷22號",
+  "district": "Da'an 大安",
+  "note": "Wagyu sea urchin roll, thick-cut beef tongue sukiyaki set",
+  "lat": 25.0284076,
+  "lng": 121.551883,
+  "approx": true,
+  "by": "@1000ccfoodie",
+  "notes": "Address from caption; pin placed on the lane. 12:00-14:30, 17:30-22:30. Tel 02-2732-5578",
+  "video": "https://www.tiktok.com/@1000ccfoodie/video/7703355672813145364"
+ },
+ {
+  "name": "Meat Up 覓晌 西門店",
+  "address": "台北市萬華區武昌街二段37號6樓",
+  "district": "Wanhua 萬華",
+  "note": "Strawberry mochi soufflé (大莓女), strawberry tiramisu",
+  "lat": 25.0446638,
+  "lng": 121.5076521,
+  "approx": false,
+  "by": "@jim.foodie.tw",
+  "notes": "Address from caption. 6F. Ximen MRT exit 6. Also a Zhongshan branch: 中山北路二段84巷6號",
+  "video": "https://www.tiktok.com/@jim.foodie.tw/video/7710927270050860296"
+ },
+ {
+  "name": "賀加小吃店 He Jia",
+  "address": "台北市信義區莊敬路325巷10號",
+  "district": "Xinyi 信義",
+  "note": "Claypot rice, spicy century egg noodles",
+  "lat": 25.0285849,
+  "lng": 121.5642624,
+  "approx": true,
+  "by": "@xu.6_0913",
+  "notes": "2 of 5 spots near City Hall MRT. Name only in caption; address from food blogs. Closed Sun",
+  "video": "https://www.tiktok.com/@xu.6_0913/video/7706469579962256658"
+ },
+ {
+  "name": "暖男炸雞 永吉店 Nuan Nan Fried Chicken",
+  "address": "臺北市信義區永吉路30巷122號",
+  "district": "Xinyi 信義",
+  "note": "Caramel fried chicken",
+  "lat": 25.0450645,
+  "lng": 121.5688235,
+  "approx": true,
+  "by": "@xu.6_0913",
+  "notes": "3 of 5 spots near City Hall MRT. Address from caption; pin placed on the lane",
+  "video": "https://www.tiktok.com/@xu.6_0913/video/7706469579962256658"
+ },
+ {
+  "name": "捲餅達人 Wrap Master",
+  "address": "台北市信義區永吉路30巷99-1號",
+  "district": "Xinyi 信義",
+  "note": "Roast duck wraps",
+  "lat": 25.0446645,
+  "lng": 121.5688235,
+  "approx": true,
+  "by": "@xu.6_0913",
+  "notes": "4 of 5 spots near City Hall MRT. Name only in caption; address from food blogs. Closed Sun",
+  "video": "https://www.tiktok.com/@xu.6_0913/video/7706469579962256658"
+ },
+ {
+  "name": "地一牛肉麵 Di Yi Beef Noodles",
+  "address": "臺北市大安區延吉街162號",
+  "district": "Da'an 大安",
+  "note": "Sichuan pepper milk beef noodles, half tendon half meat; pickled mustard greens",
+  "lat": 25.0392187,
+  "lng": 121.5549786,
+  "approx": false,
+  "by": "@1000ccfoodie",
+  "notes": "Address from caption. Daily 11:30-22:30. Tel 02-2775-5525",
+  "video": "https://www.tiktok.com/@1000ccfoodie/video/7629019480932322580"
  }
 ]
