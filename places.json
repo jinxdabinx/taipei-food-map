@@ -99,13 +99,19 @@
   "name": "饌堂黑金滷肉飯 中山店 Zhuan Tang Braised Pork Rice",
   "address": "臺北市大同區赤峰街33巷12號",
   "district": "Datong 大同",
-  "note": "Spicy braised pork rice (麻辣滷肉飯), with grilled squid",
+  "note": "Spicy braised pork rice (麻辣滷肉飯), with grilled squid; smoked cold pork trotter, mouth-watering chicken",
   "lat": 25.0540568,
   "lng": 121.5198671,
   "approx": false,
   "by": "@1000ccfoodie",
   "notes": "Address from caption. Open 12:00-20:00",
-  "video": "https://www.tiktok.com/@1000ccfoodie/video/7701275050929949973"
+  "video": "https://www.tiktok.com/@1000ccfoodie/video/7701275050929949973",
+  "more": [
+   {
+    "video": "https://www.instagram.com/reel/DewAWKaNdzF/",
+    "by": "@1000cc_ig"
+   }
+  ]
  },
  {
   "name": "宵夜牛肉麵大王 大安店 Night Beef Noodles King",
@@ -213,7 +219,13 @@
   "approx": false,
   "by": "@sonyabiteslife",
   "notes": "Address from caption. Zhongxiao Dunhua MRT exit 4. Open 10:00-18:00 daily",
-  "video": "https://www.instagram.com/reel/DgWYDQDOtWw/"
+  "video": "https://www.instagram.com/reel/DgWYDQDOtWw/",
+  "more": [
+   {
+    "video": "https://www.instagram.com/reel/Dggg_fXxRml/",
+    "by": "@linnxeats"
+   }
+  ]
  },
  {
   "name": "毓鮨割烹 貴陽店 Yu Zhi Kappo",

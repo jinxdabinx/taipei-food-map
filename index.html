@@ -41,6 +41,8 @@ header p{margin:4px 0 0;color:var(--mute);font-size:14px}
 .links a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
 .links a:hover{background:var(--pin);color:#16181b}
 .player{width:100%;max-width:540px;height:max(620px,calc(100vh - 220px));margin:0 auto;border:0;border-radius:12px;background:var(--card);display:block}
+.player+.vlabel{margin-top:24px}
+.vlabel{color:var(--mute);font-size:13px;font-weight:600;margin:0 auto 8px;max-width:540px}
 .empty{color:var(--mute);font-size:15px}
 #map{height:100%}
 .pin{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pin);border:2px solid #16181b;box-shadow:0 3px 8px #0004;display:grid;place-items:center}
@@ -82,6 +84,8 @@ function embedUrl(url){
   if (m) return `https://www.tiktok.com/player/v1/${m[1]}?description=1&music_info=1&rel=0`;
   return null;
 }
+// A place's main video plus any repeat videos in "more": [{video, by}].
+const videosOf = p => [{video: p.video, by: p.by}, ...(p.more || [])];
 
 const map = L.map("map", {zoomControl: true}).setView([25.045, 121.535], 13);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -100,7 +104,7 @@ document.getElementById("count").textContent =
 
 list.innerHTML = PLACES.map((p, i) => `<li><button data-i="${i}">
   <span class="dot">${i+1}</span>
-  <span><span class="nm">${esc(p.name)}</span><br><span class="sub">${esc(p.note)} · ${esc(p.district)}</span></span>
+  <span><span class="nm">${esc(p.name)}</span><br><span class="sub">${esc(p.note)} · ${esc(p.district)}${videosOf(p).length > 1 ? ` · ${videosOf(p).length} videos` : ""}</span></span>
 </button></li>`).join("");
 
 const markers = PLACES.map((p, i) =>
@@ -114,18 +118,24 @@ function select(i){
   markers[i].setIcon(icon(i, true));
   map.flyTo([p.lat, p.lng], Math.max(map.getZoom(), 16), {duration: matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 0.8});
   list.querySelectorAll("button").forEach(b => b.setAttribute("aria-current", b.dataset.i == i));
-  const src = embedUrl(p.video);
+  const vids = videosOf(p);
   const gmaps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(p.address || `${p.lat},${p.lng}`);
+  const players = vids.map((v, k) => {
+    const src = embedUrl(v.video);
+    const label = vids.length > 1 ? `<p class="vlabel">Video ${k+1} of ${vids.length} · ${esc(v.by)}</p>` : "";
+    return label + (src
+      ? `<iframe class="player" src="${esc(src)}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="lazy" title="Video ${k+1} for ${esc(p.name)}"></iframe>`
+      : `<p class="empty">This link type can't be embedded. Use “Original post”.</p>`);
+  }).join("");
   detail.innerHTML = `
     <div class="top"><h2>${esc(p.name)}</h2><button class="close" id="close" aria-label="Close and show all places">&times;</button></div>
     <p class="addr">${esc(p.address)} · ${esc(p.district)}${p.approx ? "<br><em>Pin is approximate (street level)</em>" : ""}</p>
     <p class="note"><b>Get:</b> ${esc(p.note)}${p.notes ? `<br>${esc(p.notes)}` : ""}</p>
     <div class="links">
       <a href="${esc(gmaps)}" target="_blank" rel="noopener">Open in Google Maps</a>
-      <a href="${esc(p.video)}" target="_blank" rel="noopener">Original post ${esc(p.by)}</a>
+      ${vids.map(v => `<a href="${esc(v.video)}" target="_blank" rel="noopener">Original post ${esc(v.by)}</a>`).join("")}
     </div>
-    ${src ? `<iframe class="player" src="${esc(src)}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="lazy" title="Video for ${esc(p.name)}"></iframe>`
-          : `<p class="empty">This link type can't be embedded. Use “Original post”.</p>`}`;
+    ${players}`;
   listView.hidden = true;
   detail.hidden = false;
   detail.scrollTop = 0;
