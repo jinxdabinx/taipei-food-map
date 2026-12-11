@@ -123,7 +123,13 @@
   "approx": false,
   "by": "@1000ccfoodie",
   "notes": "Address from caption. Open 17:30-04:00. Another branch: 安和路二段74巷4號",
-  "video": "https://www.tiktok.com/@1000ccfoodie/video/7677886563992374548"
+  "video": "https://www.tiktok.com/@1000ccfoodie/video/7677886563992374548",
+  "more": [
+   {
+    "video": "https://www.instagram.com/reel/DfWx1qLPWJ0/",
+    "by": "@intaiwanstories"
+   }
+  ]
  },
  {
   "name": "紅葉日式愛好燒 Momiji",
@@ -310,5 +316,101 @@
   "by": "@1000ccfoodie",
   "notes": "Address from caption. Daily 11:30-22:30. Tel 02-2775-5525",
   "video": "https://www.tiktok.com/@1000ccfoodie/video/7629019480932322580"
+ },
+ {
+  "name": "老井極上燒肉 台北信義店 Laojing Yakiniku",
+  "address": "臺北市信義區松仁路101號B1",
+  "district": "Xinyi 信義",
+  "note": "Kamameshi pot rice, 30cm beef tongue (reserve ahead), Xinyi-only A5 wagyu",
+  "lat": 25.0361815,
+  "lng": 121.5691873,
+  "approx": false,
+  "by": "@1000cc_ig",
+  "notes": "Address from caption. B1. 11:00-02:00. Tel 02-8786-0111",
+  "video": "https://www.instagram.com/reel/DeOjWfFtSGl/"
+ },
+ {
+  "name": "白寶奶奶港式菠蘿包 吉林店 Grandma Bai's Pineapple Buns",
+  "address": "臺北市中山區吉林路201號",
+  "district": "Zhongshan 中山",
+  "note": "Pineapple bun with butter (冰火菠蘿油), taro pudding bun, egg waffle",
+  "lat": 25.0599746,
+  "lng": 121.5303412,
+  "approx": false,
+  "by": "@fourshark_foodie",
+  "notes": "Address from caption. Near Xingtian Temple MRT. 10:00-22:00. Tel 02-2536-1907",
+  "video": "https://www.instagram.com/reel/Dfy_MlxyBjO/"
+ },
+ {
+  "name": "麵線傳奇 Mian Xian Legend",
+  "address": "臺北市中山區天祥路39號",
+  "district": "Zhongshan 中山",
+  "note": "Mixed misua with intestine, oyster and pork soup (綜合麵線)",
+  "lat": 25.0612528,
+  "lng": 121.5210579,
+  "approx": true,
+  "by": "@sasa_finger_licking",
+  "notes": "Address from caption; pin on the street. Minquan W. Rd MRT, 5 min walk. 08:15-17:00, closed Sun",
+  "video": "https://www.instagram.com/reel/DgtsZcfg0f3/"
+ },
+ {
+  "name": "台北101 Snoopy Christmas lights",
+  "address": "臺北市信義區信義路五段7號",
+  "district": "Xinyi 信義",
+  "note": "Not food: Snoopy Christmas light and music show",
+  "lat": 25.0338352,
+  "lng": 121.5644995,
+  "approx": false,
+  "by": "@vg_deerman",
+  "notes": "Show runs until Mar 2",
+  "video": "https://www.instagram.com/reel/DgcxhRTzlKl/"
+ },
+ {
+  "name": "Wumamii",
+  "address": "台北市萬華區漢口街二段20巷7號",
+  "district": "Wanhua 萬華",
+  "note": "Extra-long noodles",
+  "lat": 25.0451924,
+  "lng": 121.5080004,
+  "approx": true,
+  "by": "@by.cindythi",
+  "notes": "Address from caption (in English); pin on the lane. Ximending",
+  "video": "https://www.instagram.com/reel/DgpxrzXS_bf/"
+ },
+ {
+  "name": "美景川味小吃 Spicy Wontons",
+  "address": "台北市大安區忠孝東路四段 頂好名店城B1",
+  "district": "Da'an 大安",
+  "note": "Spicy wontons (抄手), hot and sour noodles",
+  "lat": 25.0418016,
+  "lng": 121.5477943,
+  "approx": false,
+  "by": "@mabimbap",
+  "notes": "1 of 7 East District spots. Name only in caption; location from food blogs. B1 of Dinghao Plaza; corner at the far end",
+  "video": "https://www.instagram.com/reel/DeZXjIzqW2c/"
+ },
+ {
+  "name": "北門鳳李冰 Beimen Pineapple Plum Ice",
+  "address": "台北市大安區忠孝東路四段216巷33弄9號",
+  "district": "Da'an 大安",
+  "note": "Pineapple plum shaved ice (鳳李冰), NT$45",
+  "lat": 25.0394097,
+  "lng": 121.5535087,
+  "approx": true,
+  "by": "@mabimbap",
+  "notes": "3 of 7 East District spots. Name only in caption; address from food blogs; pin on the alley. 12:00-21:30, closes some days",
+  "video": "https://www.instagram.com/reel/DeZXjIzqW2c/"
+ },
+ {
+  "name": "foldie 蔬食餐酒館",
+  "address": "台北市大安區忠孝東路四段205巷7弄11號",
+  "district": "Da'an 大安",
+  "note": "Vegetarian bistro: stinky tofu and taro duck reimagined",
+  "lat": 25.0420598,
+  "lng": 121.5524592,
+  "approx": true,
+  "by": "@mabimbap",
+  "notes": "7 of 7 East District spots. Name only in caption; address from a restaurant-week listing; pin on the alley. Tel 02-8773-6020",
+  "video": "https://www.instagram.com/reel/DeZXjIzqW2c/"
  }
 ]
